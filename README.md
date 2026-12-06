@@ -2,6 +2,19 @@
 
 CSV 거래내역을 업로드하면, 데이터 성격(연속형 수치 특징 / 신용카드류 범주형 / ERP 분개 전표)을 **자동으로 판별**해 이상 거래를 탐지하고, 실제 라벨과 비교해 탐지 성능을 검증합니다. 컬럼 매핑은 Gemini API가 컬럼명·샘플값의 의미를 해석해 처리하며(실패 시 규칙 기반으로 자동 전환), 로지스틱 회귀·의사결정나무·랜덤포레스트·그래디언트 부스팅 4가지 모델을 선택해 비교할 수 있습니다.
 
+![모델 선택, 데이터 유형 자동 판별, 탐지 성능 검증 화면](docs/images/overview.png)
+
+<details>
+<summary>화면 더 보기 — 피처 중요도·위험 요인 / 위험순 거래 목록</summary>
+
+![피처 중요도, 위험등급 분포, 위험 요인별 비율](docs/images/importance.png)
+
+![위험순 거래 목록 (학습/검증 구분 표시)](docs/images/transactions.png)
+
+</details>
+
+<sub>예시 화면: `sample_data/journal_entries.csv`(ERP 분개 전표 10,040행) · 랜덤포레스트</sub>
+
 ---
 
 ## 지원 데이터 3종 (자동 판별)
@@ -156,6 +169,7 @@ transaction-anomaly-project/
 │   ├── vite.config.js   # /api → localhost:8000 프록시
 │   └── package.json
 ├── sample_data/         # 바로 실행해볼 수 있는 샘플 CSV 2종
+├── docs/images/         # README 스크린샷
 └── README.md
 ```
 
