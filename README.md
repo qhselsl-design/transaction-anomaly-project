@@ -87,13 +87,14 @@ npm run dev
 
 ### 4. 데이터 준비
 
-데이터셋은 용량·라이선스 문제로 저장소에 포함하지 않았습니다. 아래에서 받아 화면에 업로드하면 됩니다.
+**바로 실행해보려면** `sample_data/` 폴더의 CSV를 화면에 업로드하세요. 별도 다운로드가 필요 없습니다.
 
-| 유형 | 다운로드 |
-|---|---|
-| 연속형 | [Kaggle Credit Card Fraud Detection](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud) → `creditcard.csv` |
-| 신용카드(범주형) | [IBM Synthetic Credit Card Transactions](https://www.kaggle.com/datasets/ealtman2019/credit-card-transactions) → `User0_credit_card_transactions.csv` |
-| ERP 분개 | 차변/대변 계정·승인여부·작성자 컬럼이 있는 분개 전표 CSV |
+| 파일 | 유형 | 규모 |
+|---|---|---|
+| `sample_data/journal_entries.csv` | ERP 분개(JET) | 10,040행, 이상 502건 — **추천** |
+| `sample_data/User0_credit_card_transactions.csv` | 신용카드(범주형) | 19,963행, 사기 27건 (소표본 경고가 뜨는 예시) |
+
+연속형 데이터인 [Kaggle Credit Card Fraud Detection](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud)(`creditcard.csv`, 약 150MB)은 GitHub 파일 크기 제한(100MB)을 넘어서 포함하지 않았습니다. 링크에서 받아 업로드하면 됩니다. IBM 데이터 전체는 [IBM Synthetic Credit Card Transactions](https://www.kaggle.com/datasets/ealtman2019/credit-card-transactions)에서 받을 수 있습니다.
 
 UTF-8과 CP949(엑셀에서 저장한 한글 CSV) 인코딩을 모두 지원합니다.
 
@@ -154,6 +155,7 @@ transaction-anomaly-project/
 │   │   └── App.jsx      # React UI (fetch만, ML 로직 없음)
 │   ├── vite.config.js   # /api → localhost:8000 프록시
 │   └── package.json
+├── sample_data/         # 바로 실행해볼 수 있는 샘플 CSV 2종
 └── README.md
 ```
 

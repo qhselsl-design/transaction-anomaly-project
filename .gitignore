@@ -19,6 +19,8 @@ venv/
 data/
 *.csv
 *.xlsx
+# 바로 실행해볼 수 있는 소용량 샘플만 예외로 포함
+!sample_data/*.csv
 
 # 개인 작업 노트
 PROJECT_NOTES.md
