@@ -1,0 +1,30 @@
+# dependencies / build output
+node_modules/
+dist/
+
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+
+# secrets
+.env
+.env.*
+!.env.example
+
+# datasets (용량·라이선스 문제로 저장소에 포함하지 않음 — README의 다운로드 안내 참고)
+data/
+*.csv
+*.xlsx
+
+# 개인 작업 노트
+PROJECT_NOTES.md
+
+# editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
